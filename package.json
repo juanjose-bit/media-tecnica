@@ -1,0 +1,19 @@
+{
+  "name": "media-tecnica-api",
+  "version": "1.0.0",
+  "description": "Primer servidor web con ExpressJS - Media Técnica",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "keywords": ["express", "backend", "nodejs"],
+  "author": "Juan José Zapata",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
